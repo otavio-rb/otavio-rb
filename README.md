@@ -8,7 +8,7 @@
 
 Jaboticabal, SP, Brazil · remote or hybrid
 
-[![Portfolio](portfolio.svg)](https://otavio-santos.vercel.app)
+[![Portfolio](portfolio.svg)](https://otaviosantos.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ot%C3%A1vio-santos-3b577b252/)
 [![Email](https://img.shields.io/badge/E--mail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:or424949@gmail.com)
 
